@@ -128,7 +128,7 @@
                 "open_issues": 2,
                 "owner": "sb-ai-lab",
                 "repo": "Eco2AI",
-                "stars": 283,
+                "stars": 282,
                 "topics": [
                   "ai",
                   "carbon-emissions",
@@ -165,7 +165,7 @@
                 "open_issues": 3,
                 "owner": "fvaleye",
                 "repo": "tracarbon",
-                "stars": 111,
+                "stars": 110,
                 "topics": [
                   "carbon-footprint",
                   "electricity-consumption",
@@ -725,7 +725,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:20:13.638Z",
+    "last_updated": "2026-11-28T19:09:17.229Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Green AI resources and tools to assess and reduce the environmental impacts of using and deploying AI.",

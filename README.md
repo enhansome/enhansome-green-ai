@@ -27,8 +27,8 @@ All contributions are welcome. Add links through [pull requests](https://github.
 * [carbontracker](https://github.com/lfwa/carbontracker) ⭐ 489 | 🐛 13 | 🌐 Python | 📅 2026-11-05 – Track and predict the energy consumption and carbon footprint of training deep learning models.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
 * [Zeus](https://github.com/SymbioticLab/Zeus) ⭐ 391 | 🐛 9 | 🌐 Python | 📅 2026-11-17 – A framework for deep learning energy measurement and optimization.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
 * [EcoLogits](https://github.com/genai-impact/ecologits) ⭐ 364 | 🐛 17 | 🌐 Python | 📅 2026-11-26 – Estimates the energy consumption and environmental footprint of LLM inference through APIs.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![Mac](https://img.shields.io/badge/Mac-black?style=flat\&logo=apple) ![Win](https://img.shields.io/badge/Win-black?style=flat\&logo=windows) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
-* [Eco2AI](https://github.com/sb-ai-lab/Eco2AI) ⭐ 283 | 🐛 2 | 🌐 Python | 📅 2026-11-03 – A python library which accumulates statistics about power consumption and CO2 emission during running code.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
-* [Tracarbon](https://github.com/fvaleye/tracarbon) ⭐ 111 | 🐛 3 | 🌐 Python | 📅 2026-11-24 – Tracks your device's energy consumption and calculates your carbon emissions using your location.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![Mac](https://img.shields.io/badge/Mac-black?style=flat\&logo=apple) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
+* [Eco2AI](https://github.com/sb-ai-lab/Eco2AI) ⭐ 282 | 🐛 2 | 🌐 Python | 📅 2026-11-03 – A python library which accumulates statistics about power consumption and CO2 emission during running code.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
+* [Tracarbon](https://github.com/fvaleye/tracarbon) ⭐ 110 | 🐛 3 | 🌐 Python | 📅 2026-11-24 – Tracks your device's energy consumption and calculates your carbon emissions using your location.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![Mac](https://img.shields.io/badge/Mac-black?style=flat\&logo=apple) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
 * [AIPowerMeter](https://github.com/GreenAI-Uppa/AIPowerMeter) ⭐ 23 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-03-06 – Easily monitor energy usage of machine learning programs.<br> ![Linux](https://img.shields.io/badge/Linux-black?style=flat\&logo=linux) ![GPU](https://img.shields.io/badge/GPU-black?style=flat\&logo=nvidia)
 
 <details>
@@ -176,7 +176,7 @@ Generic tools:
 * Breaking the ICE: Exploring promises and challenges of benchmarks for Inference Carbon & Energy estimation for LLMs - [Sikand et al. (2025)](https://arxiv.org/abs/2506.08727)
 * Not All Water Consumption Is Equal: A Water Stress Weighted Metric for Sustainable Computing - [Wu et al. (2025)](https://arxiv.org/abs/2506.22773)
 * Measuring the environmental impact of delivering AI at Google Scale - [Elsworth et al. (2025)](https://services.google.com/fh/files/misc/measuring_the_environmental_impact_of_delivering_ai_at_google_scale.pdf)
-* More than Carbon: Cradle-to-Grave environmental impacts of GenAI training on the Nvidia A100 GPU - [Falk et al. (2025)](https://arxiv.org/abs/2509.00093) \[[supplemental material](https://github.com/sophia-falk/more-than-carbon) ⭐ 14 | 🐛 0 | 📅 2026-02-26]
+* More than Carbon: Cradle-to-Grave environmental impacts of GenAI training on the Nvidia A100 GPU - [Falk et al. (2025)](https://arxiv.org/abs/2509.00093) \[[supplemental material](https://github.com/sophia-falk/more-than-carbon) ⭐ 15 | 🐛 0 | 📅 2026-02-26]
 * Video Killed the Energy Budget: Characterizing the Latency and Power Regimes of Open Text-to-Video Models - [Delavande et al. (2025)](https://arxiv.org/abs/2509.19222)
 * Ground-Truthing AI Energy Consumption: Validating CodeCarbon Against External Measurements - [Fischer (2025)](https://arxiv.org/abs/2509.22092)
 * Green Prompt Engineering: Investigating the Energy Impact of Prompt Design in Software Engineering - [De Martino et al. (2025)](https://arxiv.org/abs/2509.22320)
@@ -217,4 +217,4 @@ Generic tools:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
